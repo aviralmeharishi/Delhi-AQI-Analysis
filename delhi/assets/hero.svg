@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Delhi air quality: 39 stations, 71,291 readings, 427 days, 2 Diwali seasons">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#151b2e"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
+</defs>
+<rect width="1200" height="220" rx="18" fill="url(#bg)"/>
+<text x="600" y="62" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e6edf3">Delhi, one breath at a time</text>
+<text x="600" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">14 months of government sensor data, turned into one honest AQI</text>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<text x="180" y="160" font-size="44" font-weight="700" fill="url(#ac)">39</text><text x="180" y="188" font-size="14" fill="#8b949e">stations</text>
+<text x="430" y="160" font-size="44" font-weight="700" fill="url(#ac)">71,291</text><text x="430" y="188" font-size="14" fill="#8b949e">readings cleaned</text>
+<text x="700" y="160" font-size="44" font-weight="700" fill="url(#ac)">427</text><text x="700" y="188" font-size="14" fill="#8b949e">days</text>
+<text x="1000" y="160" font-size="44" font-weight="700" fill="url(#ac)">29 / 30</text><text x="1000" y="188" font-size="14" fill="#8b949e">days above AQI 300 in Nov 2025</text>
+</g>
+</svg>
