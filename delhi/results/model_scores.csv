@@ -1,0 +1,4 @@
+model,mae_ug_m3
+tomorrow = today,22.2
+Random Forest,26.2
+KNN (k=10),35.3
