@@ -4,17 +4,11 @@
 
 Government air-quality data from [OpenAQ](https://openaq.org) goes in. A clean daily AQI, charts, statistical tests and a next-day prediction come out. Change one settings cell and the same notebook works for another city.
 
-<p align="center">
-<a href="delhi/"><img src="delhi/assets/month-radial.png" alt="Average AQI by month" width="48%"></a>
-<a href="delhi/"><img src="delhi/assets/spiral.png" alt="Delhi AQI spiral" width="48%"></a>
-</p>
+<p align="center"><a href="delhi/"><img src="delhi/assets/monthly-aqi.png" alt="Average AQI by month" width="95%"></a></p>
 
-<p align="center"><a href="delhi/"><img src="delhi/assets/pm25-ridgeline.png" alt="How PM2.5 spreads, month by month" width="75%"></a></p>
+<p align="center"><a href="delhi/"><img src="delhi/assets/days-over-300.png" alt="Days with AQI above 300, by month" width="95%"></a></p>
 
-<p align="center">
-<a href="delhi/"><img src="delhi/assets/aqi-categories.png" alt="Days in each AQI category" width="49%"></a>
-<a href="delhi/"><img src="delhi/assets/pollutant-peaks.png" alt="When each pollutant peaks" width="49%"></a>
-</p>
+<p align="center"><a href="delhi/"><img src="delhi/assets/oct-nov-compare.png" alt="Oct-Nov 2025 against Oct-Nov 2026" width="95%"></a></p>
 
 ## Cities
 
