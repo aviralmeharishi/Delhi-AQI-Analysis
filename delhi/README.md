@@ -4,7 +4,10 @@
 
 Delhi's air is famous for being bad. I wanted to know *how* bad, *when*, and *why*, so I skipped the ready-made AQI feeds. I downloaded raw readings from 39 government stations, cleaned them, and worked out the AQI myself.
 
-<p align="center"><img src="assets/aqi-7day.png" alt="Delhi AQI, 7-day average" width="95%"></p>
+<p align="center">
+<img src="assets/month-radial.png" alt="Average AQI by month" width="48%">
+<img src="assets/spiral.png" alt="Delhi AQI spiral, one dot per day" width="48%">
+</p>
 
 > **Worst months:** Nov 2025 (average AQI 377) and Dec 2025 (371).
 > **Best months:** Aug and Sep 2026, at about 96 to 99. That is a fourfold swing within one year.
@@ -16,10 +19,14 @@ Each box is one day. November to January is red and maroon almost without a brea
 
 <p align="center"><img src="assets/aqi-heatmap.png" alt="Delhi AQI, day by day" width="95%"></p>
 
+<p align="center"><img src="assets/pm25-ridgeline.png" alt="How PM2.5 spreads, month by month" width="75%"></p>
+
 ### 2. Winter smog is PM2.5, summer dirt is PM10
 The AQI follows whichever pollutant is worst that day. In Nov, Dec and Jan that is almost always **PM2.5** (fine smoke particles). From March to September it is mostly **PM10** (coarse dust).
 
 <p align="center"><img src="assets/main-pollutant.png" alt="Which pollutant set the AQI" width="95%"></p>
+
+<p align="center"><img src="assets/pollutant-peaks.png" alt="When each pollutant peaks" width="75%"></p>
 
 ### 3. Oct to Nov 2026 was cleaner than the same two months in 2025
 
@@ -38,6 +45,7 @@ Average AQI is 200 to 214 on every weekday. Delhi does not breathe easier on Sun
 <details>
 <summary><b>More charts</b></summary>
 
+<p align="center"><img src="assets/aqi-7day.png" width="95%"></p>
 <p align="center"><img src="assets/stripes.png" width="95%"></p>
 <p align="center"><img src="assets/aqi-by-season.png" width="48%"> <img src="assets/aqi-categories.png" width="48%"></p>
 <p align="center"><img src="assets/aqi-by-month.png" width="95%"></p>
