@@ -1,6 +1,17 @@
+<p align="center"><img src="delhi/assets/hero.svg" alt="India AQI" width="100%"></p>
+
 # India AQI: one notebook, any city
 
 Government air-quality data from [OpenAQ](https://openaq.org) goes in. A clean daily AQI, charts, statistical tests and a next-day prediction come out. Change one settings cell and the same notebook works for another city.
+
+<p align="center"><a href="delhi/"><img src="delhi/assets/aqi-7day.png" alt="Delhi AQI, 7-day average" width="95%"></a></p>
+
+<p align="center"><a href="delhi/"><img src="delhi/assets/aqi-heatmap.png" alt="Delhi AQI, day by day" width="95%"></a></p>
+
+<p align="center">
+<a href="delhi/"><img src="delhi/assets/main-pollutant.png" alt="Which pollutant set the AQI" width="49%"></a>
+<a href="delhi/"><img src="delhi/assets/two-years.png" alt="Same two months a year apart" width="49%"></a>
+</p>
 
 ## Cities
 
