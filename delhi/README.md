@@ -1,36 +1,42 @@
-# Delhi air quality, Oct 2025 to Dec 2026
+<p align="center"><img src="assets/hero.svg" alt="Delhi, one breath at a time" width="100%"></p>
 
-How bad is Delhi's air, when is it bad, and why? I took raw readings from 39 government stations for 14 months (two Diwali seasons) and worked out the AQI myself.
+# In Nov 2025, 29 of 30 days were "Very Poor" or worse
+
+Delhi's air is famous for being bad. I wanted to know *how* bad, *when*, and *why*, so I skipped the ready-made AQI feeds. I downloaded raw readings from 39 government stations, cleaned them, and worked out the AQI myself.
 
 <p align="center"><img src="assets/aqi-7day.png" alt="Delhi AQI, 7-day average" width="95%"></p>
 
-The worst months were **November and December 2025**: average AQI of 377 and 371, with about 30 days in each above 300. The best were **August and September 2026**, at around 96 to 99.
+> **Worst months:** Nov 2025 (average AQI 377) and Dec 2025 (371).
+> **Best months:** Aug and Sep 2026, at about 96 to 99. That is a fourfold swing within one year.
 
-## What I found
+## Four things the data says
 
-**1. The bad air is a winter problem.** Each box below is one day. From November to January it is red and maroon almost without a break. From March to September it is mostly yellow.
+### 1. It is a winter problem
+Each box is one day. November to January is red and maroon almost without a break. March to September is mostly yellow.
 
 <p align="center"><img src="assets/aqi-heatmap.png" alt="Delhi AQI, day by day" width="95%"></p>
 
-**2. Winter smog is PM2.5, summer dirt is PM10.** The AQI is set by whichever pollutant is worst that day. In Nov, Dec and Jan that is almost always PM2.5 (fine smoke particles). From March to September it is mostly PM10 (coarse dust).
+### 2. Winter smog is PM2.5, summer dirt is PM10
+The AQI follows whichever pollutant is worst that day. In Nov, Dec and Jan that is almost always **PM2.5** (fine smoke particles). From March to September it is mostly **PM10** (coarse dust).
 
 <p align="center"><img src="assets/main-pollutant.png" alt="Which pollutant set the AQI" width="95%"></p>
 
-**3. Diwali 2026 was better than Diwali 2025.** Comparing 1 Oct to 30 Nov in both years:
+### 3. Oct to Nov 2026 was cleaner than the same two months in 2025
 
-| | Days with data | Mean AQI | Days above 300 | Peak AQI |
+| 1 Oct to 30 Nov | Days with data | Mean AQI | Days above 300 | Peak AQI |
 |---|---|---|---|---|
 | 2025 | 61 | 301 | 67% | 494 |
 | 2026 | 57 | 256 | 42% | 422 |
 
-A statistical test (Mann-Whitney, p = 0.0115) says this gap is unlikely to be luck. 2026 has 4 fewer days of data, so treat it with some care.
+A Mann-Whitney test gives p = 0.0115, so this gap is unlikely to be luck. (2026 has 4 fewer days of data, so read it with some care.) The 2026 peak, 8 Nov, is Diwali night.
 
 <p align="center"><img src="assets/two-years.png" alt="Same two months a year apart" width="70%"></p>
 
-**4. The day of the week makes no difference.** Average AQI is 200 to 214 on every weekday.
+### 4. The day of the week does not matter
+Average AQI is 200 to 214 on every weekday. Delhi does not breathe easier on Sundays.
 
 <details>
-<summary>More charts</summary>
+<summary><b>More charts</b></summary>
 
 <p align="center"><img src="assets/stripes.png" width="95%"></p>
 <p align="center"><img src="assets/aqi-by-season.png" width="48%"> <img src="assets/aqi-categories.png" width="48%"></p>
@@ -40,27 +46,35 @@ A statistical test (Mann-Whitney, p = 0.0115) says this gap is unlikely to be lu
 
 </details>
 
-## Can I predict tomorrow's PM2.5?
+## Can a model predict tomorrow's PM2.5?
 
-I trained on days before 1 Oct 2026 and tested on the 61 days after, using mean absolute error (lower is better).
+I trained on days before 1 Oct 2026 and tested on the 61 days after. The score is mean absolute error, so lower is better.
 
 | Model | Error (µg/m³) |
 |---|---|
-| Tomorrow = today | 22.2 |
+| **Tomorrow = today** | **22.2** |
 | Random Forest | 26.2 |
 | KNN | 35.3 |
 
-None of the models beat simply guessing that tomorrow will be like today. Delhi's air changes slowly from day to day, and one year of data (about 360 training days) is too little to learn anything better.
+**The lazy guess beat both models.** Delhi's air changes slowly from day to day, and one year (about 360 training days) is too little data to learn anything better. That is a result too: a model has to beat the simple baseline before it earns a place.
 
 <p align="center"><img src="assets/prediction.png" alt="Predicted vs actual PM2.5" width="95%"></p>
 
 ## How it was made
 
-1. **Download** daily readings from the OpenAQ API: 225 sensors at 39 government stations, about 91,000 readings.
-2. **Clean**: removed 4 sensors with too few days, readings with under 75% coverage, and negative values. 71,291 readings are left.
-3. **One number per day**: the average of all stations. Gaps up to 3 days are filled by interpolation, longer gaps are left empty in the charts.
-4. **AQI**: each pollutant is converted to the Indian CPCB scale and the worst one is the day's AQI. 408 of the 427 days have an AQI.
+1. **Download.** Daily readings from the OpenAQ API: 225 sensors at 39 government stations, about 91,000 readings.
+2. **Clean.** Removed 4 sensors with too few days, readings with under 75% coverage, and negative values. 71,291 readings remain.
+3. **One number per day.** The average of all stations. Gaps up to 3 days are filled by interpolation; longer gaps stay empty in the charts.
+4. **AQI.** Each pollutant is converted to the Indian CPCB scale and the worst one is the day's AQI. 408 of 427 days have one.
 
-**Why it won't match your phone app:** this is an approximation. CPCB uses 8-hour averages for ozone and CO, but I only have daily averages. Averaging 39 stations also smooths out peaks, so the single-station readings of 800 that apps show will not appear here. The official scale stops at 500.
+**Why it will not match your phone app:** this is an approximation. CPCB uses 8-hour averages for ozone and CO, but I only have daily averages. Averaging 39 stations also smooths out peaks, so the single-station readings of 800 that apps show will not appear here. The official scale stops at 500.
 
-The notebook is `Delhi_AQI_Analysis.ipynb`. For another city, use the [template](../template/).
+## Files
+
+| | |
+|---|---|
+| `Delhi_AQI_Analysis.ipynb` | The full notebook with outputs |
+| `results/` | Monthly table, Oct to Nov comparison, worst days and model scores as CSV |
+| `assets/` | Charts used above |
+
+Want another city? Use the [template](../template/).
