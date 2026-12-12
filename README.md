@@ -1,24 +1,30 @@
-# Air quality of Indian cities
+# India AQI: one notebook, any city
 
-One notebook that works for any city. It downloads government station data from [OpenAQ](https://openaq.org), cleans it, works out a daily AQI, draws the charts, runs a few statistical tests and tries to predict tomorrow's PM2.5.
+Government air-quality data from [OpenAQ](https://openaq.org) goes in. A clean daily AQI, charts, statistical tests and a next-day prediction come out. Change one settings cell and the same notebook works for another city.
 
 ## Cities
 
-| City | Period | What stood out |
+| City | Period | Headline |
 |---|---|---|
-| [Delhi](delhi/) | Oct 2025 to Dec 2026 | Nov and Dec 2025 averaged AQI 370+. Diwali 2026 was cleaner than Diwali 2025. |
+| [**Delhi**](delhi/) | Oct 2025 to Dec 2026 | In Nov 2025, 29 of 30 days were above AQI 300. Oct to Nov 2026 was cleaner than 2025. |
+
+More cities are added as folders next to `delhi/`.
+
+## What the notebook does
+
+1. Finds every government station in a box around the city.
+2. Downloads daily readings for six pollutants (PM2.5, PM10, NO2, SO2, CO, O3).
+3. Cleans them: drops weak sensors, low-coverage readings and negative values.
+4. Builds one value per day and converts it to the Indian CPCB AQI.
+5. Draws 20+ charts, runs the stats, and tests whether a model can beat "tomorrow = today".
 
 ## Add a city
 
-1. Copy [`template/AQI_Template.ipynb`](template/AQI_Template.ipynb) into a new folder, for example `jaipur/`.
-2. Open it in Google Colab and change the settings cell:
-   - `city`: the name as it appears in station names (for example `"Jaipur"`).
-   - `bbox`: a box around the city as `west,south,east,north`.
-   - `agencies`: the agency names that appear in the station names. Use `[]` to keep every station in the city.
-   - `start` and `end`: `start` should be 1 October, because the Diwali comparison and year labels assume it.
-3. Add your OpenAQ API key as a Colab secret named `OPENAQ_API_KEY`, then run the cells from top to bottom.
-4. Save the executed notebook and its charts in the city folder and add a short README there.
+1. Copy [`template/AQI_Template.ipynb`](template/AQI_Template.ipynb) into a new folder, for example `lucknow/`.
+2. In Google Colab, edit the settings cell: `city`, `bbox`, `agencies`, `start`, `end`. The [template README](template/) explains each one.
+3. Add your OpenAQ API key as a Colab secret named `OPENAQ_API_KEY` and run the notebook from top to bottom.
+4. Save the executed notebook and its charts in the city folder with a short README.
 
 ## Setup
 
-Python with pandas, NumPy, SciPy, scikit-learn, matplotlib and seaborn (`requirements.txt`). It is written for Google Colab, with Google Drive used to keep the downloaded data.
+Python with pandas, NumPy, SciPy, scikit-learn, matplotlib and seaborn (`requirements.txt`). Written for Google Colab, with Google Drive used to keep the downloaded data.
