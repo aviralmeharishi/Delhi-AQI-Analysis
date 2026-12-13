@@ -12,3 +12,13 @@ This is the written version of the notebook. The README shows the charts; this f
 - The day of the week makes no difference.
 - A simple "tomorrow = today" guess predicted PM2.5 better than a Random Forest or KNN.
 
+## 1. The data
+
+All readings come from the OpenAQ API, which collects what government stations publish. The window is 1 Oct 2025 to 1 Dec 2026, which is 427 days and includes two Diwali periods.
+
+- 225 sensors at 39 stations around Delhi
+- six pollutants: PM2.5, PM10, NO2, SO2, CO and O3
+- about 91,000 daily readings before cleaning
+
+OpenAQ gives pollutant concentrations, not an AQI. That is why the AQI had to be built by hand (section 3).
+
