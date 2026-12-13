@@ -71,7 +71,7 @@ Dec 2026 is left out because the data ends on 1 Dec.
 Three things stand out.
 
 - **The bad season is short and sharp.** Nov and Dec 2025 had 29 and 30 days above AQI 300. Five months later (Apr 2026) the count was 2.
-- **The best months are still not clean.** Aug and Sep 2026 sit just under 100, which is the top of "Satisfactory", and that is after monsoon rain washed the air.
+- **The best months are still not clean.** Aug and Sep 2026 sit just under 100, which is the top of "Satisfactory". Even the cleanest months are not clean.
 - **The swing is fourfold** between the worst month (Nov 2025, 377) and the best (Aug 2026, 96).
 
 <p align="center"><img src="assets/monthly-aqi.png" alt="Average AQI by month" width="90%"></p>
@@ -109,7 +109,7 @@ Two cautions:
 
 ## 7. Does the day of the week matter?
 
-Delhi has fewer trucks and offices on Sundays, so a weekday effect is plausible. I grouped the daily AQI by weekday and ran a Kruskal-Wallis test.
+Traffic and office activity follow the week, so a weekday effect is plausible. I grouped the daily AQI by weekday and ran a Kruskal-Wallis test.
 
 The weekday averages sit between 200 and 214, and the test gives **p = 0.986**. There is no weekday effect in this data. Whatever drives Delhi's AQI is much bigger than the weekly traffic pattern.
 
