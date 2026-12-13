@@ -113,3 +113,23 @@ Traffic and office activity follow the week, so a weekday effect is plausible. I
 
 The weekday averages sit between 200 and 214, and the test gives **p = 0.986**. There is no weekday effect in this data. Whatever drives Delhi's AQI is much bigger than the weekly traffic pattern.
 
+## 8. Can tomorrow's PM2.5 be predicted?
+
+The target is next-day PM2.5 for the whole city. I trained on days before 1 Oct 2026 and tested on the 61 days after, so the test set is genuinely in the future of the training set. The metric is mean absolute error in µg/m³.
+
+I tried three things:
+
+| Model | Error (µg/m³) |
+|---|---|
+| **Tomorrow = today** | **22.2** |
+| Random Forest | 26.2 |
+| KNN (k = 10) | 35.3 |
+
+For KNN, k was chosen with time-series cross-validation, not a random split, so no future days leaked into the training folds.
+
+**The baseline won.** Predicting that tomorrow equals today beat both models. Day-to-day change in Delhi's PM2.5 is small compared with the model error, and about 360 training days is too little to learn weather-driven swings. As categories, both the baseline and the Random Forest got about 59% of days right.
+
+This is a result I am comfortable reporting. A model has to beat the simplest guess before it earns a place, and here it did not.
+
+<p align="center"><img src="assets/prediction.png" alt="Predicted vs actual PM2.5" width="90%"></p>
+
