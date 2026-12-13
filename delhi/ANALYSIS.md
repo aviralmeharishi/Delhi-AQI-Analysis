@@ -89,3 +89,21 @@ So PM2.5 is the winter story, but a single very bad day can come from dust too.
 
 <p align="center"><img src="assets/main-pollutant.png" alt="Which pollutant set the AQI" width="90%"></p>
 
+## 6. Was Oct to Nov 2026 better than 2025?
+
+Both years cover the same two months (1 Oct to 30 Nov), so this is a fair comparison.
+
+| | Days with data | Mean AQI | Days above 300 | Peak AQI | Peak day |
+|---|---|---|---|---|---|
+| 2025 | 61 | 301 | 67.2% | 494 | 12 Nov |
+| 2026 | 57 | 256 | 42.1% | 422 | 8 Nov |
+
+I used a Mann-Whitney test on the daily AQI of the two years, because AQI is not normally distributed. It gave **p = 0.0115**, so a gap this big is unlikely to be chance.
+
+Two cautions:
+
+- 2026 has 4 fewer days of data, so the comparison is slightly less solid than the table suggests.
+- Diwali fell on 20 Oct in 2025 but the 2025 peak came on 12 Nov, three weeks later. In 2026 the peak (8 Nov) was Diwali night itself. So "Diwali made it worse" is not what this data shows for 2025, and one year of each cannot say what drove the difference. Weather and rainfall are not in this dataset.
+
+<p align="center"><img src="assets/oct-nov-compare.png" alt="Oct-Nov 2025 against Oct-Nov 2026" width="90%"></p>
+
