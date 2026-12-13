@@ -107,3 +107,9 @@ Two cautions:
 
 <p align="center"><img src="assets/oct-nov-compare.png" alt="Oct-Nov 2025 against Oct-Nov 2026" width="90%"></p>
 
+## 7. Does the day of the week matter?
+
+Delhi has fewer trucks and offices on Sundays, so a weekday effect is plausible. I grouped the daily AQI by weekday and ran a Kruskal-Wallis test.
+
+The weekday averages sit between 200 and 214, and the test gives **p = 0.986**. There is no weekday effect in this data. Whatever drives Delhi's AQI is much bigger than the weekly traffic pattern.
+
