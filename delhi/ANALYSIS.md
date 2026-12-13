@@ -143,3 +143,9 @@ These are the places where I would not lean on the numbers.
 - **No weather.** Wind, temperature, rain and stubble burning are not in the dataset, and they drive a lot of the variation.
 - **A few days have no AQI.** 19 of the 427 days had no PM2.5 reading and are left out of the AQI charts.
 
+## 10. What I would do next
+
+- Add weather (wind speed, temperature, rainfall) and test whether it lets a model beat "tomorrow = today".
+- Collect more winters. Two or three years would make a year-over-year comparison much stronger.
+- Look at stations one by one, to find which parts of the city carry the most PM2.5.
+- Run the same notebook on other cities. The [template](../template/) is set up for that: change the city, bounding box and dates, and everything else follows.
