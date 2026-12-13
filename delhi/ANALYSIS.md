@@ -35,3 +35,15 @@ After this, 71,291 readings remain out of about 91,000.
 
 Then all stations are averaged into one value per pollutant per day. This gives a city-wide picture, and it also hides differences between stations.
 
+## 3. Building the AQI
+
+The Indian CPCB scale gives breakpoints for each pollutant. For each day I did this:
+
+1. Converted gas readings from ppb to µg/m³ (NO2 x 1.88, SO2 x 2.62) and CO to mg/m³.
+2. Turned each pollutant into a sub-index by interpolating between the CPCB breakpoints.
+3. Took the highest sub-index as the day's AQI, and noted which pollutant it came from.
+
+A day needs a PM2.5 reading to get an AQI. 408 of the 427 days qualify.
+
+The categories used in the charts are Good (0 to 50), Satisfactory (51 to 100), Moderate (101 to 200), Poor (201 to 300), Very Poor (301 to 400) and Severe (401 to 500).
+
