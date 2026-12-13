@@ -47,3 +47,32 @@ A day needs a PM2.5 reading to get an AQI. 408 of the 427 days qualify.
 
 The categories used in the charts are Good (0 to 50), Satisfactory (51 to 100), Moderate (101 to 200), Poor (201 to 300), Very Poor (301 to 400) and Severe (401 to 500).
 
+## 4. When is it bad?
+
+| Month | Mean AQI | Mean PM2.5 (µg/m³) | Days above 300 |
+|---|---|---|---|
+| Oct 2025 | 228 | 105 | 12 |
+| Nov 2025 | 377 | 219 | 29 |
+| Dec 2025 | 371 | 213 | 30 |
+| Jan 2026 | 299 | 140 | 16 |
+| Feb 2026 | 243 | 105 | 3 |
+| Mar 2026 | 169 | 77 | 1 |
+| Apr 2026 | 181 | 69 | 2 |
+| May 2026 | 150 | 52 | 1 |
+| Jun 2026 | 144 | 42 | 0 |
+| Jul 2026 | 117 | 39 | 1 |
+| Aug 2026 | 96 | 35 | 0 |
+| Sep 2026 | 99 | 38 | 0 |
+| Oct 2026 | 175 | 74 | 1 |
+| Nov 2026 | 329 | 168 | 23 |
+
+Dec 2026 is left out because the data ends on 1 Dec.
+
+Three things stand out.
+
+- **The bad season is short and sharp.** Nov and Dec 2025 had 29 and 30 days above AQI 300. Five months later (Apr 2026) the count was 2.
+- **The best months are still not clean.** Aug and Sep 2026 sit just under 100, which is the top of "Satisfactory", and that is after monsoon rain washed the air.
+- **The swing is fourfold** between the worst month (Nov 2025, 377) and the best (Aug 2026, 96).
+
+<p align="center"><img src="assets/monthly-aqi.png" alt="Average AQI by month" width="90%"></p>
+
