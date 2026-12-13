@@ -76,3 +76,16 @@ Three things stand out.
 
 <p align="center"><img src="assets/monthly-aqi.png" alt="Average AQI by month" width="90%"></p>
 
+## 5. Which pollutant is responsible?
+
+The AQI is the worst of the six sub-indices, so every day has a "main pollutant". Counting them by month shows two seasons:
+
+- **Nov to Jan: PM2.5.** Fine particles from smoke and combustion decide the AQI almost every day.
+- **Mar to Sep: PM10.** Coarse dust takes over once the smoke season ends.
+
+The worst days in the data show the same split. The two days that hit the 500 cap (13 and 14 Dec 2025) were led by PM10 and PM2.5, and the next two worst (11 and 12 Nov 2025, AQI 451 and 494) were both PM10.
+
+So PM2.5 is the winter story, but a single very bad day can come from dust too.
+
+<p align="center"><img src="assets/main-pollutant.png" alt="Which pollutant set the AQI" width="90%"></p>
+
