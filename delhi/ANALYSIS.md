@@ -22,3 +22,16 @@ All readings come from the OpenAQ API, which collects what government stations p
 
 OpenAQ gives pollutant concentrations, not an AQI. That is why the AQI had to be built by hand (section 3).
 
+## 2. Cleaning
+
+Raw sensor data is messy, so before any chart I did four things:
+
+1. Dropped 4 sensors that reported on too few days.
+2. Dropped readings from sensor-days with less than 75% coverage.
+3. Dropped negative values, which are sensor faults and not real air.
+4. Filled gaps of up to 3 days by interpolation. Longer gaps stay empty in the charts, so the plots never show data that was not measured.
+
+After this, 71,291 readings remain out of about 91,000.
+
+Then all stations are averaged into one value per pollutant per day. This gives a city-wide picture, and it also hides differences between stations.
+
