@@ -133,3 +133,13 @@ This is a result I am comfortable reporting. A model has to beat the simplest gu
 
 <p align="center"><img src="assets/prediction.png" alt="Predicted vs actual PM2.5" width="90%"></p>
 
+## 9. Limits
+
+These are the places where I would not lean on the numbers.
+
+- **The AQI is an approximation.** CPCB uses 8-hour averages for ozone and CO, and I only have daily means. Phone apps show single-station hourly readings, which can reach 800. The official scale stops at 500, so the two will not match.
+- **City-wide averaging smooths peaks.** Averaging 39 stations hides the worst neighbourhoods.
+- **One year of data.** The year-over-year result compares one Oct to Nov against another. It says 2026 was cleaner, not why, and it says nothing about a trend.
+- **No weather.** Wind, temperature, rain and stubble burning are not in the dataset, and they drive a lot of the variation.
+- **A few days have no AQI.** 19 of the 427 days had no PM2.5 reading and are left out of the AQI charts.
+
