@@ -81,8 +81,9 @@ I trained on days before 1 Oct 2026 and tested on the 61 days after. The score i
 
 | | |
 |---|---|
+| `ANALYSIS.md` | The written analysis: method, findings, limits |
 | `Delhi_AQI_Analysis.ipynb` | The full notebook with outputs |
 | `results/` | Monthly table, Oct to Nov comparison, worst days and model scores as CSV |
 | `assets/` | Charts used above |
 
-Want another city? Use the [template](../template/).
+Want the full write-up? Read the [analysis](ANALYSIS.md). Want another city? Use the [template](../template/).
