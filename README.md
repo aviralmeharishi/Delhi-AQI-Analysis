@@ -14,7 +14,7 @@ Government air-quality data from [OpenAQ](https://openaq.org) goes in. A clean d
 
 | City | Period | Headline |
 |---|---|---|
-| [**Delhi**](delhi/) | Oct 2025 to Dec 2026 | In Nov 2025, 29 of 30 days were above AQI 300. Oct to Nov 2026 was cleaner than 2025. |
+| [**Delhi**](delhi/) ([analysis](delhi/ANALYSIS.md)) | Oct 2025 to Dec 2026 | In Nov 2025, 29 of 30 days were above AQI 300. Oct to Nov 2026 was cleaner than 2025. |
 
 More cities are added as folders next to `delhi/`.
 
