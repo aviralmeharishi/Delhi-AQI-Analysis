@@ -10,3 +10,5 @@
 | `start`, `end` | `start` is 1 October; `end` is the day after the last day you want |
 
 Everything after that (cleaning, AQI, charts, stats, prediction) reads from those settings.
+
+If you only want the AQI calculation, `aqi_calc.py` in the repo root has it as plain functions: `daily_aqi` takes a DataFrame with `pm25`, `pm10`, `no2`, `so2`, `o3` and `co` columns and returns the AQI and main pollutant per day.
