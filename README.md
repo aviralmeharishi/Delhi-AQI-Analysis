@@ -35,6 +35,16 @@ More cities are added as folders next to `delhi/`.
 
 The full checklist is in [CONTRIBUTING.md](CONTRIBUTING.md), and you can [request a city](../../issues/new?template=new-city.md) as an issue.
 
+## Reading list
+
+| | |
+|---|---|
+| [Delhi analysis](delhi/ANALYSIS.md) | Method, findings and limits, section by section |
+| [Glossary](docs/glossary.md) | AQI, PM2.5, CPCB and the other terms in plain words |
+| [FAQ](docs/faq.md) | Why it differs from your phone app, and other common questions |
+| [Data sources](docs/data-sources.md) | Where the readings come from and how they are cleaned |
+| [`aqi_calc.py`](aqi_calc.py) | The AQI conversion as plain functions you can import |
+
 ## Setup
 
 Python with pandas, NumPy, SciPy, scikit-learn, matplotlib and seaborn (`requirements.txt`). Written for Google Colab, with Google Drive used to keep the downloaded data.
