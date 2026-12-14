@@ -33,6 +33,8 @@ More cities are added as folders next to `delhi/`.
 3. Add your OpenAQ API key as a Colab secret named `OPENAQ_API_KEY` and run the notebook from top to bottom.
 4. Save the executed notebook and its charts in the city folder with a short README.
 
+The full checklist is in [CONTRIBUTING.md](CONTRIBUTING.md), and you can [request a city](../../issues/new?template=new-city.md) as an issue.
+
 ## Setup
 
 Python with pandas, NumPy, SciPy, scikit-learn, matplotlib and seaborn (`requirements.txt`). Written for Google Colab, with Google Drive used to keep the downloaded data.
