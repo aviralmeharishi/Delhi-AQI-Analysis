@@ -43,6 +43,7 @@ The full checklist is in [CONTRIBUTING.md](CONTRIBUTING.md), and you can [reques
 | [Glossary](docs/glossary.md) | AQI, PM2.5, CPCB and the other terms in plain words |
 | [FAQ](docs/faq.md) | Why it differs from your phone app, and other common questions |
 | [Data sources](docs/data-sources.md) | Where the readings come from and how they are cleaned |
+| [Changelog](CHANGELOG.md) | What changed, by day |
 | [`aqi_calc.py`](aqi_calc.py) | The AQI conversion as plain functions you can import |
 
 ## Setup
